@@ -1,0 +1,88 @@
+*{
+    padding: 0;
+    font-family: sans-serif;
+    margin: 0;
+}
+
+body{
+    display: flex;
+   align-items: center;
+   justify-content: center;
+   min-height: 100vh;
+   text-align: center;
+   background-color: rgb(236, 240, 22);
+
+}
+
+section{
+    padding: 10px;
+    width: 400px;
+    background-color: white;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 3px 3px 10px yellowgreen;
+
+    
+}
+.full-input{
+    border: none;
+
+    
+
+}
+
+h1{
+    margin-bottom: 10px;
+
+
+
+}
+
+input{
+    width: 80%;
+    padding: 10px;
+    border: 1px solid rgb(70, 68, 68);
+    /* color: blue; */
+}
+
+button{
+    width:10%;
+    padding: 10px;
+    
+}
+section:hover{
+    color: blue;
+    background-color: rgb(180, 180, 184);
+}
+button:hover{
+    background: rgb(60, 60, 90);
+    color: white;
+}
+.paragraphe_style{
+    /* width: 80%; */
+    padding: 10px;
+    border: 1px solid rgb(70, 68, 68);
+    margin: 5px;
+    display: flex;
+    word-break: break-all;
+    background-color: bisque;
+    color: black;
+    animation: anime 0.5s linear;
+    
+}
+.paragraphe_style :last-child{
+    margin-bottom: 0;
+}
+@keyframes anime{
+    from{
+        transform: translateY(50px);
+    }
+}
+.paragraphe_click{
+    background-color: brown;
+    text-decoration: line-through;
+}
+
+
+
+
